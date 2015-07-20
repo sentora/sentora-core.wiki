@@ -8,6 +8,15 @@ To do this, you will need:
 * Install Ruby on Rails through rvm or rbenv
 * (Optional) Install Capistrano to deploy your application directly from the terminal.
 
+## Install Phusion Passenger (CentOS or Ubuntu)
+
+For Ubuntu:
+
+https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#install_on_debian_ubuntu
+
+For CentOS:
+
+https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#installing_or_upgrading_on_red_hat
 
 ## Creating your app space.
 
