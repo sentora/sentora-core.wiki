@@ -12,17 +12,15 @@ To do this, you will need:
 ## Creating your app space.
 
 1. Create a "domain" in your Sentora panel and give it a new home directory.
-2. Once the directory is active create an .htaccess file with the following commands
+2. Once the directory is active create an .htaccess file in the root home directory.
 
 ```
-sudo nano
+sudo -u git -H editor .htaccess
 ```
-
-**We need to create an .htaccess file if it is not already there.**
-
+3. The .htaccess file should contain the following code; just modify the 'domain_name' part with what you selected in the previous step. Make sure to change the Passenger Ruby parameter to your Ruby installation directory. In my case I am using rvm and ruby 2.2.2
 ```
 PassengerEnabled On
 PassengerLoadShellEnvVars On
 PassengerAppRoot /var/sentora/hostdata/zadmin/public_html/'domain_name'/current
-PassengerRuby /usr/local/rvm/wrappers/ruby-2.1.5/ruby
+PassengerRuby /usr/local/rvm/wrappers/"ruby-2.2.2"/ruby
 ```
