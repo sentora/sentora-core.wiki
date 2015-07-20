@@ -17,7 +17,7 @@ To do this, you will need:
 ```
 sudo -u git -H editor .htaccess
 ```
-3. The .htaccess file should contain the following code; just modify the 'domain_name' part with what you selected in the previous step. Make sure to change the Passenger Ruby parameter to your Ruby installation directory. In my case I am using rvm and ruby 2.2.2
+* The .htaccess file should contain the following code; just modify the 'domain_name' part with what you selected in the previous step. Make sure to change the Passenger Ruby parameter to your Ruby installation directory. In my case I am using rvm and ruby 2.2.2
 ```
 PassengerEnabled On
 PassengerLoadShellEnvVars On
