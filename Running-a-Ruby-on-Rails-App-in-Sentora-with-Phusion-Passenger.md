@@ -3,7 +3,7 @@ A Ruby on Rails app can be hosted in Sentora running Phusion Passenger, the way 
 To do this, you will need:
 
 * SSH sudo Access to the server
-* Installing Phusion Passenger in Apache or NGINX.
+* Installing Phusion Passenger for Apache
 
 
 ## Creating your app space.
