@@ -1,3 +1,5 @@
+# **This is not secure**
+
 A Ruby on Rails app can be hosted in Sentora running Phusion Passenger, the way to do it is not very intuitive but this is an attempt at explaining the method that has worked for me.
 
 To do this, you will need:
